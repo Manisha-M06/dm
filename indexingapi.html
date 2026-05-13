@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Google Indexing API Demo</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:25px;
+    margin-top:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h1{
+    text-align:center;
+    color:#4285F4;
+}
+
+h2{
+    color:#0d6efd;
+    margin-top:25px;
+}
+
+ol{
+    line-height:2;
+}
+
+pre{
+    background:#eee;
+    padding:15px;
+    border-radius:5px;
+    overflow:auto;
+}
+
+.note{
+    background:#fff3cd;
+    padding:10px;
+    border-left:5px solid orange;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Demonstration of Google Indexing API</h1>
+
+<p>
+Google Indexing API helps website owners notify Google whenever
+a webpage is added, updated, or removed.
+</p>
+
+<h2>Steps to Get Google to Index Your Website</h2>
+
+<ol>
+<li>Create a project in Google Cloud Console</li>
+
+<li>Enable the Indexing API</li>
+
+<li>Create a Service Account</li>
+
+<li>Download the JSON Authentication Key</li>
+
+<li>Add the Service Account as Owner in Google Search Console</li>
+
+<li>Send URL requests using Indexing API</li>
+
+<li>Check indexing status in Google Search Console</li>
+</ol>
+
+<h2>Sample API Request</h2>
+
+<pre>
+POST https://indexing.googleapis.com/v3/urlNotifications:publish
+
+{
+  "url": "https://www.example.com/page1",
+  "type": "URL_UPDATED"
+}
+</pre>
+
+<h2>Types of Requests</h2>
+
+<ul>
+<li><b>URL_UPDATED</b> - When webpage is added or updated</li>
+<li><b>URL_DELETED</b> - When webpage is removed</li>
+</ul>
+
+<h2>Advantages</h2>
+
+<ul>
+<li>Faster indexing in Google Search</li>
+<li>Improves SEO visibility</li>
+<li>Helps Google detect updates quickly</li>
+<li>Useful for job posting and live stream pages</li>
+</ul>
+
+<div class="note">
+<b>Note:</b> Google Indexing API mainly supports Job Posting and Live Stream pages.
+</div>
+
+</div>
+
+</body>
+</html>

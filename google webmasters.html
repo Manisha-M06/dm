@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Google Indexing API</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f5f5f5;
+    padding:20px;
+}
+.container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+h1{
+    color:#0d6efd;
+}
+ol{
+    line-height:2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Google Webmasters Indexing API</h1>
+
+<p>The Google Indexing API helps website owners notify Google when pages are added or updated.</p>
+
+<h3>Steps to Use:</h3>
+
+<ol>
+<li>Create a project in Google Cloud Console</li>
+<li>Enable Indexing API</li>
+<li>Create Service Account</li>
+<li>Download JSON Key File</li>
+<li>Use API request to submit URL</li>
+<li>Check indexing status in Google Search Console</li>
+</ol>
+
+<h3>Sample API Request:</h3>
+
+<pre>
+POST https://indexing.googleapis.com/v3/urlNotifications:publish
+
+{
+  "url": "https://example.com/page",
+  "type": "URL_UPDATED"
+}
+</pre>
+
+</div>
+
+</body>
+</html>

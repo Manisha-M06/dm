@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Silk Touch Skin Clinic</title>
+
+<style>
+body{
+    font-family:Verdana;
+    background:#fff5f7;
+    margin:20px;
+}
+.container{
+    width:85%;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+h1{
+    text-align:center;
+    color:#d63384;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+table,th,td{
+    border:1px solid #444;
+}
+th{
+    background:#d63384;
+    color:white;
+    padding:10px;
+}
+td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Silk Touch Skin Clinic - Keyword Research</h1>
+
+<table>
+
+<tr>
+<th>Keyword</th>
+<th>Search Volume</th>
+<th>Competition</th>
+</tr>
+
+<tr>
+<td>Best Skincare Routine</td>
+<td>90,000</td>
+<td>High</td>
+</tr>
+
+<tr>
+<td>Best Anti Aging Skincare</td>
+<td>60,000</td>
+<td>Medium</td>
+</tr>
+
+<tr>
+<td>Best Skincare for Sensitive Skin</td>
+<td>45,000</td>
+<td>Low</td>
+</tr>
+
+<tr>
+<td>Best Skincare Routine for Oily Skin</td>
+<td>70,000</td>
+<td>Medium</td>
+</tr>
+
+</table>
+</div>
+
+</body>
+</html>
